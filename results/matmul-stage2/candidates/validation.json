@@ -1,0 +1,41 @@
+{
+  "checks": {
+    "torch_strict": 122,
+    "persistent_default": 122,
+    "persistent_tuned": 122,
+    "candidate_128x128": 122,
+    "candidate_128x256": 122
+  },
+  "mismatching_checks": {
+    "torch_strict": 0,
+    "persistent_default": 0,
+    "persistent_tuned": 0,
+    "candidate_128x128": 0,
+    "candidate_128x256": 0
+  },
+  "metadata": {
+    "type": "metadata",
+    "source_commit": "8498899ac1ddb5e1a2910d3e0fbf0c01d6006b13",
+    "python": "3.14.8 (main, Oct 14 2026, 01:04:34) [Clang 23.1.3 ]",
+    "torch": "2.14.0+cu132",
+    "cuda": "13.2",
+    "gpu": "NVIDIA H100 PCIe",
+    "sms": 114,
+    "script_sha256": "01048a06a528b59d0cbdd77066ec4ec282c50ae160680923e46efa64c90edfbb",
+    "driver": "595.112.07",
+    "timestamp": 1797196325.3752909,
+    "trials": 7,
+    "timing": "CUDA graph: 32 calls sharing a fixed output, 10 replays per sample; events; excludes compilation/capture/host wrapper/allocation",
+    "stream_weights": true,
+    "methods": [
+      "torch_strict",
+      "persistent_default",
+      "persistent_tuned",
+      "candidate_128x128",
+      "candidate_128x256"
+    ],
+    "qkv_candidates": true,
+    "torch_baseline": "reduced BF16 reduction disabled; not identical to default inference path",
+    "weights": "synthetic Gaussian, scaled by 0.02; row-major weight transposed as in linear"
+  }
+}

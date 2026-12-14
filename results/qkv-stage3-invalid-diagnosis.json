@@ -1,0 +1,110 @@
+{
+  "accepted_performance_run": false,
+  "source_archive": "qkv-stage3-invalid.tar.gz",
+  "evidence": [
+    {
+      "cell": [
+        16,
+        128,
+        128
+      ],
+      "trial": 16,
+      "seconds": 1.5947703629499301,
+      "cell_median_seconds": 0.4633283889852464,
+      "jit_event_count": 3,
+      "jit_events": [
+        {
+          "wall_ns": 1797198046256260770,
+          "phase": {
+            "name": "measurement",
+            "cell": [
+              16,
+              128,
+              128
+            ]
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": null
+        },
+        {
+          "wall_ns": 1797198046565474358,
+          "phase": {
+            "name": "measurement",
+            "cell": [
+              16,
+              128,
+              128
+            ]
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": null
+        },
+        {
+          "wall_ns": 1797198047127608023,
+          "phase": {
+            "name": "measurement",
+            "cell": [
+              16,
+              128,
+              128
+            ]
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": null
+        }
+      ],
+      "gc_overlap_seconds": 0.005203887
+    },
+    {
+      "cell": [
+        16,
+        2048,
+        128
+      ],
+      "trial": 20,
+      "seconds": 2.041184421046637,
+      "cell_median_seconds": 1.0818535309517756,
+      "jit_event_count": 2,
+      "jit_events": [
+        {
+          "wall_ns": 1797198090843589101,
+          "phase": {
+            "name": "measurement",
+            "cell": [
+              16,
+              2048,
+              128
+            ]
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": null
+        },
+        {
+          "wall_ns": 1797198091289893678,
+          "phase": {
+            "name": "measurement",
+            "cell": [
+              16,
+              2048,
+              128
+            ]
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": null
+        }
+      ],
+      "gc_overlap_seconds": 0.000567468
+    }
+  ],
+  "interpretation": "Both observed large spikes overlap new matmul JIT events. GC overlap is reported separately. This does not retroactively establish the cause of the uninstrumented PCIe spike."
+}

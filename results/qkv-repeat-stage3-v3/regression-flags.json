@@ -1,0 +1,6 @@
+{
+  "rule": "Median increase >3%; descriptive screen, not a significance test",
+  "flagged_cells": [],
+  "large_spike_rule": "Trial >max(1.25*process-cell median, median+0.05s)",
+  "large_spike_count": 0
+}

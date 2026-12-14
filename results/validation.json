@@ -1,0 +1,38 @@
+[
+  {
+    "round": 0,
+    "mode": "0",
+    "checks": 18,
+    "token_mismatches": 0,
+    "logprob_mismatches": 12,
+    "vllm_commit": "8498899ac1ddb5e1a2910d3e0fbf0c01d6006b13",
+    "experiment_sha256": "25b7657049037d97a65213a235b78005167ce36ec563f1ffafcbc631f62d7be2"
+  },
+  {
+    "round": 1,
+    "mode": "1",
+    "checks": 18,
+    "token_mismatches": 0,
+    "logprob_mismatches": 0,
+    "vllm_commit": "8498899ac1ddb5e1a2910d3e0fbf0c01d6006b13",
+    "experiment_sha256": "25b7657049037d97a65213a235b78005167ce36ec563f1ffafcbc631f62d7be2"
+  },
+  {
+    "round": 2,
+    "mode": "1",
+    "checks": 18,
+    "token_mismatches": 0,
+    "logprob_mismatches": 0,
+    "vllm_commit": "8498899ac1ddb5e1a2910d3e0fbf0c01d6006b13",
+    "experiment_sha256": "25b7657049037d97a65213a235b78005167ce36ec563f1ffafcbc631f62d7be2"
+  },
+  {
+    "round": 3,
+    "mode": "0",
+    "checks": 18,
+    "token_mismatches": 0,
+    "logprob_mismatches": 12,
+    "vllm_commit": "8498899ac1ddb5e1a2910d3e0fbf0c01d6006b13",
+    "experiment_sha256": "25b7657049037d97a65213a235b78005167ce36ec563f1ffafcbc631f62d7be2"
+  }
+]

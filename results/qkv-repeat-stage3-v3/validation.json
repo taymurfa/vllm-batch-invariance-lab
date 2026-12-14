@@ -1,0 +1,2181 @@
+{
+  "diagnostics": [
+    {
+      "round": 0,
+      "variant": "control",
+      "jit_events": [
+        {
+          "wall_ns": 1797198718010730184,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=16, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718013009758,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=32, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718015291942,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718018800825,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718020055004,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198718021422625,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718022885516,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198718024226976,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718025474275,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198718027016058,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718029788450,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=32, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718031026719,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=32, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198718032326728,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718033630818,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198718036429320,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718037723939,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198718039085900,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718362323954,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718674193768,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198718676384361,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718677882753,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198718679180723,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198718680697816,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198718682237689,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        }
+      ],
+      "qkv_boundary_configs": [
+        {
+          "m": 2047,
+          "config": {
+            "BLOCK_SIZE_M": 64,
+            "BLOCK_SIZE_N": 64,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 4,
+            "num_stages": 4
+          }
+        },
+        {
+          "m": 2048,
+          "config": {
+            "BLOCK_SIZE_M": 64,
+            "BLOCK_SIZE_N": 64,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 4,
+            "num_stages": 4
+          }
+        },
+        {
+          "m": 4096,
+          "config": {
+            "BLOCK_SIZE_M": 64,
+            "BLOCK_SIZE_N": 64,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 4,
+            "num_stages": 4
+          }
+        },
+        {
+          "m": 4097,
+          "config": {
+            "BLOCK_SIZE_M": 64,
+            "BLOCK_SIZE_N": 64,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 4,
+            "num_stages": 4
+          }
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "variant": "candidate",
+      "jit_events": [
+        {
+          "wall_ns": 1797198906255908525,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=16, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906258246340,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=32, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906260661757,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906264240610,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906265483239,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198906266889310,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906268336022,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198906269705572,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906270967791,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198906272529825,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906273879515,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906276708208,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=32, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906278108629,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=32, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198906279309317,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906280632966,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198906283322577,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198906285006392,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906288578726,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906290115589,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198906291685272,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906293142444,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198906294506335,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797198906295795844,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797198906297074093,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        }
+      ],
+      "qkv_boundary_configs": [
+        {
+          "m": 2047,
+          "config": {
+            "BLOCK_SIZE_M": 64,
+            "BLOCK_SIZE_N": 64,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 4,
+            "num_stages": 4
+          }
+        },
+        {
+          "m": 2048,
+          "config": {
+            "BLOCK_SIZE_M": 128,
+            "BLOCK_SIZE_N": 128,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 8,
+            "num_stages": 3
+          }
+        },
+        {
+          "m": 4096,
+          "config": {
+            "BLOCK_SIZE_M": 128,
+            "BLOCK_SIZE_N": 128,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 8,
+            "num_stages": 3
+          }
+        },
+        {
+          "m": 4097,
+          "config": {
+            "BLOCK_SIZE_M": 64,
+            "BLOCK_SIZE_N": 64,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 4,
+            "num_stages": 4
+          }
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "variant": "candidate",
+      "jit_events": [
+        {
+          "wall_ns": 1797199092164723427,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=16, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092166946480,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=32, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092169347297,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092172966961,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092174198530,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199092175574600,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092177000072,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199092178349853,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092179585361,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199092181099664,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092182404754,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092185121184,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=32, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092186412064,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=32, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199092187607812,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092188896012,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199092191549932,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199092193171996,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092196811181,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092203340339,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199092205324290,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092206748051,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199092208098491,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199092209339460,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199092210581799,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        }
+      ],
+      "qkv_boundary_configs": [
+        {
+          "m": 2047,
+          "config": {
+            "BLOCK_SIZE_M": 64,
+            "BLOCK_SIZE_N": 64,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 4,
+            "num_stages": 4
+          }
+        },
+        {
+          "m": 2048,
+          "config": {
+            "BLOCK_SIZE_M": 128,
+            "BLOCK_SIZE_N": 128,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 8,
+            "num_stages": 3
+          }
+        },
+        {
+          "m": 4096,
+          "config": {
+            "BLOCK_SIZE_M": 128,
+            "BLOCK_SIZE_N": 128,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 8,
+            "num_stages": 3
+          }
+        },
+        {
+          "m": 4097,
+          "config": {
+            "BLOCK_SIZE_M": 64,
+            "BLOCK_SIZE_N": 64,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 4,
+            "num_stages": 4
+          }
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "variant": "control",
+      "jit_events": [
+        {
+          "wall_ns": 1797199276900673420,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=16, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276903173238,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=32, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276905437122,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276909068407,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276910311146,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199276911746177,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276913184919,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199276914552040,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276915861009,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199276917381952,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276920246236,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=32, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276921498955,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=32, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199276922862315,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276924169905,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199276927173020,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276928463480,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199276929858491,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=256, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=2, num_warps=8, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276933549296,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276935039759,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=32, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199276936658404,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276938114106,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=128, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=3, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199276939485236,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        },
+        {
+          "wall_ns": 1797199276940779186,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=64, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=5, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', 'D'), ('i32', 'D'), ('i32', 'D'), ('i3..."
+        },
+        {
+          "wall_ns": 1797199276942047895,
+          "phase": {
+            "name": "prewarm",
+            "cell": null
+          },
+          "backend": "Triton",
+          "event": "kernel JIT compilation",
+          "fn_name": "matmul_kernel_persistent",
+          "detail": "constexprs={A_LARGE=False, BLOCK_SIZE_K=128, BLOCK_SIZE_M=64, BLOCK_SIZE_N=128, B_LARGE=False, C_LARGE=False, GROUP_SIZE_M=8, HAS_BIAS=False, NUM_SMS=132, bias_ptr=None, stride_ak=1, stride_bias=1, stride_bk=1, stride_cn=1}; signature={A_LARGE='constexpr', BLOCK_SIZE_K='constexpr', BLOCK_SIZE_M='constexpr', BLOCK_SIZE_N='constexpr', B_LARGE='constexpr', C_LARGE='constexpr', GROUP_SIZE_M='constexpr', HAS_BIAS='constexpr', K='i32', M='i32', N='i32', NUM_SMS='constexpr', a_ptr='*bf16', b_ptr='*bf16', bias_ptr='constexpr', c_ptr='*bf16', stride_ak='constexpr', stride_am='i32', stride_bias='constexpr', stride_bk='constexpr', stride_bn='i32', stride_cm='i32', stride_cn='constexpr'}; extra_compile_info={configs=[{(0,): [['tt.divisibility', 16]], (1,): [['tt.divisibility', 16]], (2,): [['tt.divisibility', 16]], (3,): [], (4,): ..., device=0, enable_fp_fusion=True, extern_libs=(('libdevice', '/opt/batch-lab-venv/lib/python3.14/site-packages/triton/backends/nvidia/lib/libdevice.10.bc'),), is_warmup=False, launch_cooperative_grid=False, num_ctas=1, num_stages=4, num_warps=4, specialization_data='{\"name\": \"vllm.model_executor.determinism.batch_invariant.matmul_kernel_persistent\", \"signature\": {\"a_ptr\": \"*bf16\",...}; key=\"[('*bf16', 'D'), ('*bf16', 'D'), ('*bf16', 'D'), ('constexpr', None), ('i32', ''), ('i32', 'D'), ('i32', 'D'), ('i32..."
+        }
+      ],
+      "qkv_boundary_configs": [
+        {
+          "m": 2047,
+          "config": {
+            "BLOCK_SIZE_M": 64,
+            "BLOCK_SIZE_N": 64,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 4,
+            "num_stages": 4
+          }
+        },
+        {
+          "m": 2048,
+          "config": {
+            "BLOCK_SIZE_M": 64,
+            "BLOCK_SIZE_N": 64,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 4,
+            "num_stages": 4
+          }
+        },
+        {
+          "m": 4096,
+          "config": {
+            "BLOCK_SIZE_M": 64,
+            "BLOCK_SIZE_N": 64,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 4,
+            "num_stages": 4
+          }
+        },
+        {
+          "m": 4097,
+          "config": {
+            "BLOCK_SIZE_M": 64,
+            "BLOCK_SIZE_N": 64,
+            "BLOCK_SIZE_K": 128,
+            "GROUP_SIZE_M": 8,
+            "num_warps": 4,
+            "num_stages": 4
+          }
+        }
+      ]
+    }
+  ],
+  "outliers": [],
+  "descriptive_pooled_samples": [
+    {
+      "cell": [
+        1,
+        128,
+        1
+      ],
+      "variant": "control",
+      "n": 60,
+      "mean_seconds": 0.01584088977930757,
+      "median_seconds": 0.015724186960142106,
+      "p95_seconds": 0.016485669487155973,
+      "max_seconds": 0.019377391086891294
+    },
+    {
+      "cell": [
+        1,
+        128,
+        1
+      ],
+      "variant": "candidate",
+      "n": 60,
+      "mean_seconds": 0.015926150843733923,
+      "median_seconds": 0.015678289986681193,
+      "p95_seconds": 0.016489091631956398,
+      "max_seconds": 0.022360715898685157
+    },
+    {
+      "cell": [
+        1,
+        128,
+        128
+      ],
+      "variant": "control",
+      "n": 60,
+      "mean_seconds": 0.39382182237265323,
+      "median_seconds": 0.39379640901461244,
+      "p95_seconds": 0.3953617230406962,
+      "max_seconds": 0.39566236292012036
+    },
+    {
+      "cell": [
+        1,
+        128,
+        128
+      ],
+      "variant": "candidate",
+      "n": 60,
+      "mean_seconds": 0.3851703502897484,
+      "median_seconds": 0.38540964300045744,
+      "p95_seconds": 0.3928498325869441,
+      "max_seconds": 0.39511278399731964
+    },
+    {
+      "cell": [
+        1,
+        2048,
+        1
+      ],
+      "variant": "control",
+      "n": 60,
+      "mean_seconds": 0.029975534077190485,
+      "median_seconds": 0.029627176001667976,
+      "p95_seconds": 0.032191452622646465,
+      "max_seconds": 0.03284598595928401
+    },
+    {
+      "cell": [
+        1,
+        2048,
+        1
+      ],
+      "variant": "candidate",
+      "n": 60,
+      "mean_seconds": 0.028682656516321004,
+      "median_seconds": 0.028231334465090185,
+      "p95_seconds": 0.03126532351016067,
+      "max_seconds": 0.03143697406630963
+    },
+    {
+      "cell": [
+        1,
+        2048,
+        128
+      ],
+      "variant": "control",
+      "n": 60,
+      "mean_seconds": 0.4767434554096932,
+      "median_seconds": 0.476521042000968,
+      "p95_seconds": 0.4792329536692705,
+      "max_seconds": 0.48088822001591325
+    },
+    {
+      "cell": [
+        1,
+        2048,
+        128
+      ],
+      "variant": "candidate",
+      "n": 60,
+      "mean_seconds": 0.47093523005993726,
+      "median_seconds": 0.4743510375265032,
+      "p95_seconds": 0.47646821312373505,
+      "max_seconds": 0.47720694402232766
+    },
+    {
+      "cell": [
+        8,
+        128,
+        1
+      ],
+      "variant": "control",
+      "n": 60,
+      "mean_seconds": 0.03134596840439675,
+      "median_seconds": 0.03129537450149655,
+      "p95_seconds": 0.03199336873949506,
+      "max_seconds": 0.033131378004327416
+    },
+    {
+      "cell": [
+        8,
+        128,
+        1
+      ],
+      "variant": "candidate",
+      "n": 60,
+      "mean_seconds": 0.031188518173682192,
+      "median_seconds": 0.031245774938724935,
+      "p95_seconds": 0.031870072981109845,
+      "max_seconds": 0.031979402992874384
+    },
+    {
+      "cell": [
+        8,
+        128,
+        128
+      ],
+      "variant": "control",
+      "n": 60,
+      "mean_seconds": 0.43943426955956966,
+      "median_seconds": 0.4395261309691705,
+      "p95_seconds": 0.44144603570457547,
+      "max_seconds": 0.44266536296345294
+    },
+    {
+      "cell": [
+        8,
+        128,
+        128
+      ],
+      "variant": "candidate",
+      "n": 60,
+      "mean_seconds": 0.43971225868638913,
+      "median_seconds": 0.43957821908406913,
+      "p95_seconds": 0.44127674677292816,
+      "max_seconds": 0.44194159703329206
+    },
+    {
+      "cell": [
+        8,
+        2048,
+        1
+      ],
+      "variant": "control",
+      "n": 60,
+      "mean_seconds": 0.23640138731570914,
+      "median_seconds": 0.23699588852468878,
+      "p95_seconds": 0.24442600465845316,
+      "max_seconds": 0.2510055899620056
+    },
+    {
+      "cell": [
+        8,
+        2048,
+        1
+      ],
+      "variant": "candidate",
+      "n": 60,
+      "mean_seconds": 0.22673908616028104,
+      "median_seconds": 0.2268055234453641,
+      "p95_seconds": 0.23751859827898442,
+      "max_seconds": 0.2416319689946249
+    },
+    {
+      "cell": [
+        8,
+        2048,
+        128
+      ],
+      "variant": "control",
+      "n": 60,
+      "mean_seconds": 0.7209764710724509,
+      "median_seconds": 0.7208423590054736,
+      "p95_seconds": 0.7326718798081856,
+      "max_seconds": 0.7354157220106572
+    },
+    {
+      "cell": [
+        8,
+        2048,
+        128
+      ],
+      "variant": "candidate",
+      "n": 60,
+      "mean_seconds": 0.7179830724858524,
+      "median_seconds": 0.717652820982039,
+      "p95_seconds": 0.7226343036454637,
+      "max_seconds": 0.7249097729800269
+    },
+    {
+      "cell": [
+        16,
+        128,
+        1
+      ],
+      "variant": "control",
+      "n": 60,
+      "mean_seconds": 0.04208199942368083,
+      "median_seconds": 0.042157808027695864,
+      "p95_seconds": 0.043303088063839826,
+      "max_seconds": 0.04490653402172029
+    },
+    {
+      "cell": [
+        16,
+        128,
+        1
+      ],
+      "variant": "candidate",
+      "n": 60,
+      "mean_seconds": 0.0426273333413216,
+      "median_seconds": 0.04266528249718249,
+      "p95_seconds": 0.04366324701695703,
+      "max_seconds": 0.044130943017080426
+    },
+    {
+      "cell": [
+        16,
+        128,
+        128
+      ],
+      "variant": "control",
+      "n": 60,
+      "mean_seconds": 0.4634024897687292,
+      "median_seconds": 0.46356452704640105,
+      "p95_seconds": 0.4666686266544275,
+      "max_seconds": 0.46807221707422286
+    },
+    {
+      "cell": [
+        16,
+        128,
+        128
+      ],
+      "variant": "candidate",
+      "n": 60,
+      "mean_seconds": 0.4635346041022179,
+      "median_seconds": 0.46342584799276665,
+      "p95_seconds": 0.4658587029320188,
+      "max_seconds": 0.46722329303156585
+    },
+    {
+      "cell": [
+        16,
+        2048,
+        1
+      ],
+      "variant": "control",
+      "n": 60,
+      "mean_seconds": 0.4768039763943913,
+      "median_seconds": 0.47791943000629544,
+      "p95_seconds": 0.48546895729377865,
+      "max_seconds": 0.49293160100933164
+    },
+    {
+      "cell": [
+        16,
+        2048,
+        1
+      ],
+      "variant": "candidate",
+      "n": 60,
+      "mean_seconds": 0.45570869754689436,
+      "median_seconds": 0.4556683265254833,
+      "p95_seconds": 0.4632910653424915,
+      "max_seconds": 0.4668360810028389
+    },
+    {
+      "cell": [
+        16,
+        2048,
+        128
+      ],
+      "variant": "control",
+      "n": 60,
+      "mean_seconds": 1.092226971971104,
+      "median_seconds": 1.093908406503033,
+      "p95_seconds": 1.1038914827397093,
+      "max_seconds": 1.106056567048654
+    },
+    {
+      "cell": [
+        16,
+        2048,
+        128
+      ],
+      "variant": "candidate",
+      "n": 60,
+      "mean_seconds": 1.079717107899099,
+      "median_seconds": 1.0799652090063319,
+      "p95_seconds": 1.0856475013890303,
+      "max_seconds": 1.0882818839745596
+    }
+  ],
+  "checks_per_worker": 18,
+  "all_four_workers_exactly_equal": true,
+  "environment": {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "vllm_commit": "8498899ac1ddb5e1a2910d3e0fbf0c01d6006b13",
+    "vllm_version": "0.1.dev1+g8498899ac",
+    "torch": "2.14.0+cu132",
+    "python": "3.14.8 (main, Oct 14 2026, 01:04:34) [Clang 23.1.3 ]",
+    "cuda": "13.2",
+    "gpu": "NVIDIA H100 NVL",
+    "backend": "FLASH_ATTN",
+    "dependencies": "agent-detector==2.0.0\naiohappyeyeballs==2.7.1\naiohttp==3.14.5\naiosignal==1.4.0\nannotated-doc==0.0.7\nannotated-types==0.8.0\nanthropic==2.20.0\nanyio==4.16.0\napache-tvm-ffi==0.1.11\nastor==0.8.1\nattrs==26.1.0\nblake3==1.0.12\ncachetools==8.0.5\ncbor2==6.3.0\ncertifi==2026.11.20\ncffi==2.1.1\ncharset-normalizer==3.5.3\nclick==8.5.1\ncloudpickle==3.1.3\ncompressed-tensors==0.20.1\ncryptography==51.0.1\ncuda-bindings==13.5.1\ncuda-core==1.3.1\ncuda-pathfinder==1.9.1\ncuda-python==13.5.1\ncuda-tile==1.8.1\ncuda-toolkit==13.2.1\ndepyf==0.20.0\ndetect-installer==0.2.1\ndill==0.4.1\ndnspython==2.9.2\ndocstring-parser==0.18.0\neinops==0.8.2\nemail-validator==2.4.0\nfastapi==0.136.3\nfastapi-cli==0.0.34\nfastapi-cloud-cli==0.29.2\nfastar==0.12.0\nfastsafetensors==0.5.0\nfilelock==4.5.1\nflashinfer-python==0.7.6.post1\nfrozenlist==1.8.0\nfsspec==2026.9.0\ngoogleapis-common-protos==1.76.0\ngrpcio==1.86.0\nh11==0.16.0\nhf-xet==1.8.2\nhttpcore==1.0.9\nhttpcore2==2.18.1\nhttptools==0.9.0\nhttpx==0.29.0\nhttpx2==2.18.1\nhuggingface-hub==2.7.0\nhumming-kernels==0.1.20\nidna==3.22\nijson==3.6.0\ninstanttensor==0.2.3\njinja2==3.1.6\njiter==0.19.0\njmespath==1.1.0\njsonschema==4.26.0\njsonschema-specifications==2025.9.1\nkernels==0.19.1\nlark==1.2.2\nllguidance==1.7.6\nllvmlite==0.47.0\nloguru==0.8.0\nmarkdown-it-py==4.3.0\nmarkupsafe==3.0.4\nmcp==2.3.0\nmcp-types==2.3.0\nmdurl==0.1.2\nmeteorjson==3.13.0\nmistral-common==1.13.1\nml-dtypes==0.7.0\nmodel-hosting-container-standards==0.1.17\nmpmath==1.3.0\nmsgspec==0.23.0\nmultidict==7.2.1\nnccl-extensions==0.3.0\nnccl4py==0.7.0\nnetworkx==3.7\nninja==1.13.2\nnumba==0.65.0\nnumpy==2.4.6\nnvidia-cublas==13.4.0.1\nnvidia-cuda-cccl==13.2.75\nnvidia-cuda-crt==13.2.78\nnvidia-cuda-cupti==13.2.75\nnvidia-cuda-nvcc==13.2.78\nnvidia-cuda-nvrtc==13.2.78\nnvidia-cuda-runtime==13.2.75\nnvidia-cudnn-cu13==9.24.0.43\nnvidia-cudnn-frontend==1.35.1\nnvidia-cufft==12.2.0.46\nnvidia-cufile==1.17.1.22\nnvidia-curand==10.4.2.55\nnvidia-cusolver==12.2.0.1\nnvidia-cusparse==12.7.10.1\nnvidia-cusparselt-cu13==0.8.1\nnvidia-cutlass-dsl==4.8.0\nnvidia-cutlass-dsl-libs-base==4.8.0\nnvidia-cutlass-dsl-libs-core==4.8.0\nnvidia-cutlass-dsl-libs-cu12==4.8.0\nnvidia-cutlass-dsl-libs-cu13==4.8.0\nnvidia-ml-py==13.620.70\nnvidia-nccl-cu13==2.30.7\nnvidia-nvjitlink==13.5.79\nnvidia-nvshmem-cu13==3.4.5\nnvidia-nvtx==13.2.75\nnvidia-nvvm==13.2.78\nnvtx==0.2.15\nopenai==3.67.0\nopencv-python-headless==5.1.0.95\nopentelemetry-api==1.46.1\nopentelemetry-exporter-http-transport==0.67b1\nopentelemetry-exporter-otlp==1.46.1\nopentelemetry-exporter-otlp-common==0.67b1\nopentelemetry-exporter-otlp-proto-common==1.46.1\nopentelemetry-exporter-otlp-proto-grpc==1.46.1\nopentelemetry-exporter-otlp-proto-http==1.46.1\nopentelemetry-proto==1.46.1\nopentelemetry-sdk==1.46.1\nopentelemetry-semantic-conventions==0.67b1\nopentelemetry-semantic-conventions-ai==0.5.1\noss-harmony==0.0.12\noutlines-core==0.2.14\npackaging==26.4\npartial-json-parser==0.2.1.1.post7\npillow==13.0.0\nportalocker==4.4.2\nprometheus-client==0.26.0\nprometheus-fastapi-instrumentator==8.1.1\npropcache==0.5.4\nprotobuf==7.37.0\npsutil==7.2.2\npy-cpuinfo==9.0.0\npybase64==1.5.2\npycountry==26.2.16\npycparser==3.12\npydantic==2.14.4\npydantic-core==2.50.5\npydantic-extra-types==2.11.1\npydantic-settings==2.16.4\npygments==2.21.0\npyjwt==2.15.1\npynvvideocodec==3.0.0\npython-dotenv==1.2.4\npython-json-logger==4.2.0\npython-multipart==0.0.34\npyyaml==6.0.4\npyzmq==27.3.0\nquack-kernels==0.6.5\nreferencing==0.37.0\nregex==2026.12.10\nrequests==2.34.2\nrich==15.0.0\nrich-toolkit==0.20.6\nrignore==0.8.1\nrpds-py==2026.9.1\nsafetensors==0.8.0\nsentencepiece==0.2.3\nsentry-sdk==3.1.0\nsetproctitle==1.3.8\nsetuptools==80.10.2\nshellingham==1.5.4\nsix==1.17.0\nsniffio==1.3.1\nsse-starlette==3.7.1\nstarlette==1.10.0\nsupervisor==4.3.0\nsympy==1.14.0\ntabulate==0.10.0\ntiktoken==0.14.0\ntilelang==0.1.12\ntokenizers==0.23.3\ntokenspeed-mla==2.0.3\ntokenspeed-triton==3.9.10.post20261028\ntomlkit==0.15.3\ntorch==2.14.0+cu132\ntorch-c-dlpack-ext==0.1.5\ntorchaudio==2.11.1+cu132\ntorchcodec==1.0.0+cu132\ntorchvision==0.29.2+cu132\ntqdm==4.70.1\ntransformers==5.27.1\ntriton==3.8.0\ntruststore==0.10.5\ntyper==0.29.3\ntyping-extensions==4.16.0\ntyping-inspection==0.4.5\nurllib3==2.8.0\nuvicorn==0.56.0\nuvloop==0.24.0\n-e file:///opt/vllm\nwatchfiles==1.3.0\nwebsockets==17.4\nxgrammar==0.2.9\nyarl==1.25.1\nz3-solver==4.15.4.0",
+    "experiment_sha256": "6c85f1a474eeaefacfc0bd252d8342772648c7d68c8e955cefe2489a63b42d71",
+    "driver_sha256": "5eb39b95bb382b1a2003a8db84364d2611cf5fb9bd6c23780cc621878be400ce",
+    "candidate_sha256": "8ca87c393c1040d56b48ec45b85087d0e8b67c9427b042b04e0af6cd98c2481e",
+    "diagnostics_sha256": "70d32b2e2db79000d00dcab33cf539d27519dfa6c0d21ecd11204ee405fdfbfc"
+  },
+  "rows": [
+    [
+      1,
+      128,
+      1,
+      0.015702579024946317,
+      0.015665965765947476,
+      -0.23316716916803593
+    ],
+    [
+      1,
+      128,
+      128,
+      0.39387132826959714,
+      0.3851328337623272,
+      -2.2186165582706807
+    ],
+    [
+      1,
+      2048,
+      1,
+      0.029621778550790623,
+      0.028261730476515368,
+      -4.59137884628793
+    ],
+    [
+      1,
+      2048,
+      128,
+      0.4768924155214336,
+      0.47315954478108324,
+      -0.7827490265847059
+    ],
+    [
+      8,
+      128,
+      1,
+      0.03133651678217575,
+      0.031196564494166523,
+      -0.4466108629177068
+    ],
+    [
+      8,
+      128,
+      128,
+      0.439327017753385,
+      0.4396406722662505,
+      0.07139431452893863
+    ],
+    [
+      8,
+      2048,
+      1,
+      0.2364287950040307,
+      0.22681956746964715,
+      -4.06432200198783
+    ],
+    [
+      8,
+      2048,
+      128,
+      0.720516794041032,
+      0.7180435692425817,
+      -0.3432570647769473
+    ],
+    [
+      16,
+      128,
+      1,
+      0.04206107323989272,
+      0.04260280152084306,
+      1.2879563910807024
+    ],
+    [
+      16,
+      128,
+      128,
+      0.46347275347216055,
+      0.46345723851118237,
+      -0.003347545430010257
+    ],
+    [
+      16,
+      2048,
+      1,
+      0.47737595275975764,
+      0.4559176797629334,
+      -4.4950469064836245
+    ],
+    [
+      16,
+      2048,
+      128,
+      1.092097999760881,
+      1.0796068285417277,
+      -1.1437775018256935
+    ]
+  ],
+  "process_medians": [
+    [
+      0,
+      "control",
+      8,
+      2048,
+      128,
+      0.7126333975465968,
+      0.7077013480011374,
+      0.7185589710716158
+    ],
+    [
+      0,
+      "control",
+      8,
+      128,
+      128,
+      0.4386952839558944,
+      0.43717440590262413,
+      0.44086939201224595
+    ],
+    [
+      0,
+      "control",
+      1,
+      2048,
+      1,
+      0.02949028753209859,
+      0.028527869028039277,
+      0.031989380018785596
+    ],
+    [
+      0,
+      "control",
+      16,
+      128,
+      1,
+      0.04140575148630887,
+      0.04009644209872931,
+      0.04490653402172029
+    ],
+    [
+      0,
+      "control",
+      16,
+      128,
+      128,
+      0.4617340889526531,
+      0.45900218398310244,
+      0.46475239004939795
+    ],
+    [
+      0,
+      "control",
+      8,
+      2048,
+      1,
+      0.23441120545612648,
+      0.22386982303578407,
+      0.2440648659830913
+    ],
+    [
+      0,
+      "control",
+      16,
+      2048,
+      128,
+      1.0827223460073583,
+      1.0739533189916983,
+      1.0915023629786447
+    ],
+    [
+      0,
+      "control",
+      1,
+      2048,
+      128,
+      0.4760693145217374,
+      0.47306390409357846,
+      0.4791029050247744
+    ],
+    [
+      0,
+      "control",
+      8,
+      128,
+      1,
+      0.03151816804893315,
+      0.030483898939564824,
+      0.033131378004327416
+    ],
+    [
+      0,
+      "control",
+      1,
+      128,
+      1,
+      0.015778562054038048,
+      0.015608904068358243,
+      0.019377391086891294
+    ],
+    [
+      0,
+      "control",
+      1,
+      128,
+      128,
+      0.3929097160580568,
+      0.3918492749799043,
+      0.3939251760020852
+    ],
+    [
+      0,
+      "control",
+      16,
+      2048,
+      1,
+      0.47887700697174296,
+      0.460336253978312,
+      0.4890251039760187
+    ],
+    [
+      1,
+      "candidate",
+      8,
+      2048,
+      128,
+      0.7171731754788198,
+      0.7107413349440321,
+      0.7238789109978825
+    ],
+    [
+      1,
+      "candidate",
+      8,
+      128,
+      128,
+      0.43975044903345406,
+      0.43760563200339675,
+      0.44194159703329206
+    ],
+    [
+      1,
+      "candidate",
+      1,
+      2048,
+      1,
+      0.02819576347246766,
+      0.027277899906039238,
+      0.03137505101040006
+    ],
+    [
+      1,
+      "candidate",
+      16,
+      128,
+      1,
+      0.0423180854995735,
+      0.04117369803134352,
+      0.044130943017080426
+    ],
+    [
+      1,
+      "candidate",
+      16,
+      128,
+      128,
+      0.46289200702449307,
+      0.4603760439204052,
+      0.46504837402608246
+    ],
+    [
+      1,
+      "candidate",
+      8,
+      2048,
+      1,
+      0.22683361149393022,
+      0.21741551510058343,
+      0.2416319689946249
+    ],
+    [
+      1,
+      "candidate",
+      16,
+      2048,
+      128,
+      1.0803042895859107,
+      1.0725225080968812,
+      1.0882818839745596
+    ],
+    [
+      1,
+      "candidate",
+      1,
+      2048,
+      128,
+      0.4746330635389313,
+      0.4722186520230025,
+      0.47686816204804927
+    ],
+    [
+      1,
+      "candidate",
+      8,
+      128,
+      1,
+      0.030729476013220847,
+      0.030430646962486207,
+      0.031541973003186285
+    ],
+    [
+      1,
+      "candidate",
+      1,
+      128,
+      1,
+      0.015534663514699787,
+      0.01514779799617827,
+      0.022360715898685157
+    ],
+    [
+      1,
+      "candidate",
+      1,
+      128,
+      128,
+      0.39236290304688737,
+      0.3918584550265223,
+      0.39511278399731964
+    ],
+    [
+      1,
+      "candidate",
+      16,
+      2048,
+      1,
+      0.45701347349677235,
+      0.44295454293023795,
+      0.4668360810028389
+    ],
+    [
+      2,
+      "candidate",
+      8,
+      2048,
+      128,
+      0.7189139630063437,
+      0.7116759240161628,
+      0.7249097729800269
+    ],
+    [
+      2,
+      "candidate",
+      8,
+      128,
+      128,
+      0.4395308954990469,
+      0.438021071953699,
+      0.4418116200249642
+    ],
+    [
+      2,
+      "candidate",
+      1,
+      2048,
+      1,
+      0.028327697480563074,
+      0.027203371049836278,
+      0.03143697406630963
+    ],
+    [
+      2,
+      "candidate",
+      16,
+      128,
+      1,
+      0.04288751754211262,
+      0.04213571606669575,
+      0.04375058098230511
+    ],
+    [
+      2,
+      "candidate",
+      16,
+      128,
+      128,
+      0.46402246999787167,
+      0.462017924990505,
+      0.46722329303156585
+    ],
+    [
+      2,
+      "candidate",
+      8,
+      2048,
+      1,
+      0.2268055234453641,
+      0.21438820601906627,
+      0.23833690793253481
+    ],
+    [
+      2,
+      "candidate",
+      16,
+      2048,
+      128,
+      1.0789093674975447,
+      1.0697390779387206,
+      1.0856081279926002
+    ],
+    [
+      2,
+      "candidate",
+      1,
+      2048,
+      128,
+      0.47168602602323517,
+      0.456547562032938,
+      0.47720694402232766
+    ],
+    [
+      2,
+      "candidate",
+      8,
+      128,
+      1,
+      0.0316636529751122,
+      0.031031839083880186,
+      0.031979402992874384
+    ],
+    [
+      2,
+      "candidate",
+      1,
+      128,
+      1,
+      0.015797268017195165,
+      0.015456224093213677,
+      0.016405017930082977
+    ],
+    [
+      2,
+      "candidate",
+      1,
+      128,
+      128,
+      0.37790276447776705,
+      0.37662523589096963,
+      0.3789608309743926
+    ],
+    [
+      2,
+      "candidate",
+      16,
+      2048,
+      1,
+      0.45482188602909446,
+      0.43909451900981367,
+      0.4668349380372092
+    ],
+    [
+      3,
+      "control",
+      8,
+      2048,
+      128,
+      0.7284001905354671,
+      0.7231257469393313,
+      0.7354157220106572
+    ],
+    [
+      3,
+      "control",
+      8,
+      128,
+      128,
+      0.4399587515508756,
+      0.4379525010008365,
+      0.44266536296345294
+    ],
+    [
+      3,
+      "control",
+      1,
+      2048,
+      1,
+      0.029753269569482654,
+      0.028843075968325138,
+      0.03284598595928401
+    ],
+    [
+      3,
+      "control",
+      16,
+      128,
+      1,
+      0.04271639499347657,
+      0.04180082096718252,
+      0.04362415906507522
+    ],
+    [
+      3,
+      "control",
+      16,
+      128,
+      128,
+      0.465211417991668,
+      0.46156773797702044,
+      0.46807221707422286
+    ],
+    [
+      3,
+      "control",
+      8,
+      2048,
+      1,
+      0.2384463845519349,
+      0.22581270907539874,
+      0.2510055899620056
+    ],
+    [
+      3,
+      "control",
+      16,
+      2048,
+      128,
+      1.1014736535144038,
+      1.0963144500274211,
+      1.106056567048654
+    ],
+    [
+      3,
+      "control",
+      1,
+      2048,
+      128,
+      0.47771551652112976,
+      0.4753470759605989,
+      0.48088822001591325
+    ],
+    [
+      3,
+      "control",
+      8,
+      128,
+      1,
+      0.03115486551541835,
+      0.030847326037473977,
+      0.03169710899237543
+    ],
+    [
+      3,
+      "control",
+      1,
+      128,
+      1,
+      0.015626595995854586,
+      0.015121208969503641,
+      0.017229229910299182
+    ],
+    [
+      3,
+      "control",
+      1,
+      128,
+      128,
+      0.3948329404811375,
+      0.3931014839326963,
+      0.39566236292012036
+    ],
+    [
+      3,
+      "control",
+      16,
+      2048,
+      1,
+      0.4758748985477723,
+      0.45976379001513124,
+      0.49293160100933164
+    ]
+  ]
+}

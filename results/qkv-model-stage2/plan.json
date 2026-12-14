@@ -1,0 +1,24 @@
+{
+  "variants": [
+    "control",
+    "candidate",
+    "candidate",
+    "control"
+  ],
+  "cells": [
+    [
+      16,
+      2048,
+      1
+    ],
+    [
+      16,
+      2048,
+      128
+    ]
+  ],
+  "trials": 10,
+  "driver_sha256": "82901da136e858baff90d99a98f95051466a0ec957a91f87bab58ef78210ce1b",
+  "experiment_sha256": "25b7657049037d97a65213a235b78005167ce36ec563f1ffafcbc631f62d7be2",
+  "candidate_sha256": "8ca87c393c1040d56b48ec45b85087d0e8b67c9427b042b04e0af6cd98c2481e"
+}

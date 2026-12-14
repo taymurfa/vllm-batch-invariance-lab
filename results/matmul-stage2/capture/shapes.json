@@ -1,0 +1,2483 @@
+{
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "workers": [
+    [
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 4096,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 84
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 4096,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 84
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 128,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 2,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 4096,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 84
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 4096,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 84
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 16,
+        "n": 151936,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 5
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 32,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 32,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 32,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 32,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 32,
+          "BLOCK_SIZE_N": 32,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 32,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 32,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 32,
+        "n": 151936,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 16,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 84
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 32,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 16,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 84
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 16,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 84
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 16,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 84
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 140
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 140
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 140
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 2,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 140
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2,
+        "n": 151936,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 2
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 1,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 84
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 1,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 84
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 1,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 84
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 1,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 84
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 1,
+        "n": 151936,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 3
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2304,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2304,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 128,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 2,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2304,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 2304,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 128,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 2,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 1024,
+        "n": 151936,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 2
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 256,
+        "n": 151936,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 3,
+        "n": 151936,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 32,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 32,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 32,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 32,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 32,
+          "BLOCK_SIZE_N": 32,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 32,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 24,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 24,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 32,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 24,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 32,
+          "BLOCK_SIZE_N": 32,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 24,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 24,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 24,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 32,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 24,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 32,
+          "BLOCK_SIZE_N": 32,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 24,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 16,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 32,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 16,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 16,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 16,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 8,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 8,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 8,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 8,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 8,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 8,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 8,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 8,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 4,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 4,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 4,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 4,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": false,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 4,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 4,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 4,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 4,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 2,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 1,
+        "n": 4096,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 5,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 1,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 1,
+        "n": 12288,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 32,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 1,
+        "n": 2048,
+        "phase": "initialization",
+        "stream_capturing": true,
+        "python_calls": 56
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2048,
+        "n": 4096,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2048,
+        "n": 2048,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 128,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 2,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2048,
+        "n": 12288,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 2048,
+        "n": 2048,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 1,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 4096,
+        "n": 4096,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 196
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 4096,
+        "n": 2048,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 196
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 128,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 2,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 4096,
+        "n": 12288,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 196
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 4096,
+        "n": 2048,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 196
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 3,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 5,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 7,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 9,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 11,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 13,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 15,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 2
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 64,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2105,
+        "n": 4096,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2105,
+        "n": 2048,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 128,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 2,
+          "num_warps": 8
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2105,
+        "n": 12288,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          6144,
+          1
+        ],
+        "b_stride": [
+          1,
+          6144
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 64,
+          "BLOCK_SIZE_N": 128,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 6144,
+        "m": 2105,
+        "n": 2048,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 28
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 16,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 120
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 14,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 12,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 10,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 8,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 3,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 6,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 4,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      },
+      {
+        "a_stride": [
+          2048,
+          1
+        ],
+        "b_stride": [
+          1,
+          2048
+        ],
+        "config": {
+          "BLOCK_SIZE_K": 128,
+          "BLOCK_SIZE_M": 16,
+          "BLOCK_SIZE_N": 256,
+          "GROUP_SIZE_M": 8,
+          "num_stages": 4,
+          "num_warps": 4
+        },
+        "dtype": "torch.bfloat16",
+        "k": 2048,
+        "m": 2,
+        "n": 151936,
+        "phase": "generation",
+        "stream_capturing": false,
+        "python_calls": 1
+      }
+    ]
+  ],
+  "note": "Python calls include capture/warmup. Graph replays are not counted. Diagnostic instrumentation changes host overhead; no latency claim."
+}

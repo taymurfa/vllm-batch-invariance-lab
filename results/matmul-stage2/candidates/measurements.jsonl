@@ -1,0 +1,693 @@
+{"type": "metadata", "source_commit": "8498899ac1ddb5e1a2910d3e0fbf0c01d6006b13", "python": "3.14.8 (main, Oct 14 2026, 01:04:34) [Clang 23.1.3 ]", "torch": "2.14.0+cu132", "cuda": "13.2", "gpu": "NVIDIA H100 PCIe", "sms": 114, "script_sha256": "01048a06a528b59d0cbdd77066ec4ec282c50ae160680923e46efa64c90edfbb", "driver": "595.112.07", "timestamp": 1797196325.3752909, "trials": 7, "timing": "CUDA graph: 32 calls sharing a fixed output, 10 replays per sample; events; excludes compilation/capture/host wrapper/allocation", "stream_weights": true, "methods": ["torch_strict", "persistent_default", "persistent_tuned", "candidate_128x128", "candidate_128x256"], "qkv_candidates": true, "torch_baseline": "reduced BF16 reduction disabled; not identical to default inference path", "weights": "synthetic Gaussian, scaled by 0.02; row-major weight transposed as in linear"}
+{"type": "weight_pool", "shape": "qkv_proj", "copies": 8, "total_bytes": 134217728}
+{"type": "accuracy", "shape": "qkv_proj", "m": 2048, "method": "candidate_128x128", "finite": true, "mismatched_vs_tuned": 0, "max_abs_error_fp32": 0.007799386978149414, "normalized_rmse_fp32": 0.0016590877203270793}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 0, "us": 96.70429825782776, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 1, "us": 102.42979526519775, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 2, "us": 108.51069688796997, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 3, "us": 108.96660089492798, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 4, "us": 116.58819913864136, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 5, "us": 112.90910243988037, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 6, "us": 112.16369867324829, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "accuracy", "shape": "qkv_proj", "m": 2048, "method": "torch_strict", "finite": true, "mismatched_vs_tuned": null, "max_abs_error_fp32": 0.007799386978149414, "normalized_rmse_fp32": 0.0016590877203270793}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 0, "us": 75.62459707260132, "config": null}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 1, "us": 78.42190265655518, "config": null}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 2, "us": 85.71770191192627, "config": null}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 3, "us": 90.77230095863342, "config": null}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 4, "us": 89.89250063896179, "config": null}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 5, "us": 89.87540006637573, "config": null}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 6, "us": 88.67070078849792, "config": null}
+{"type": "accuracy", "shape": "qkv_proj", "m": 2048, "method": "candidate_128x256", "finite": true, "mismatched_vs_tuned": 0, "max_abs_error_fp32": 0.007799386978149414, "normalized_rmse_fp32": 0.0016590877203270793}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 0, "us": 135.95839738845825, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 1, "us": 129.73129749298096, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 2, "us": 129.16200160980225, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 3, "us": 129.07049655914307, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 4, "us": 129.25699949264526, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 5, "us": 129.0796995162964, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 6, "us": 129.0745973587036, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "accuracy", "shape": "qkv_proj", "m": 2048, "method": "persistent_tuned", "finite": true, "mismatched_vs_tuned": null, "max_abs_error_fp32": 0.007799386978149414, "normalized_rmse_fp32": 0.0016590877203270793}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 0, "us": 144.29160356521606, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 1, "us": 159.70360040664673, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 2, "us": 158.47270488739014, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 3, "us": 158.18339586257935, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 4, "us": 158.16919803619385, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 5, "us": 158.1568956375122, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 6, "us": 159.4223976135254, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "accuracy", "shape": "qkv_proj", "m": 2048, "method": "persistent_default", "finite": true, "mismatched_vs_tuned": null, "max_abs_error_fp32": 0.007799386978149414, "normalized_rmse_fp32": 0.0016590877203270793}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 0, "us": 101.43829584121704, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 1, "us": 109.35829877853394, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 2, "us": 110.83580255508423, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 3, "us": 110.14879941940308, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 4, "us": 109.82910394668579, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 5, "us": 110.12860536575317, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "timing", "shape": "qkv_proj", "m": 2048, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 6, "us": 113.45210075378418, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "accuracy", "shape": "qkv_proj", "m": 4096, "method": "persistent_tuned", "finite": true, "mismatched_vs_tuned": null, "max_abs_error_fp32": 0.007804393768310547, "normalized_rmse_fp32": 0.001653843093663454}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 0, "us": 332.3904037475586, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 1, "us": 317.05949306488037, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 2, "us": 319.32549476623535, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 3, "us": 314.4937992095947, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 4, "us": 313.00199031829834, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 5, "us": 311.84239387512207, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_tuned", "trial": 6, "us": 313.7021064758301, "config": {"BLOCK_SIZE_M": 64, "BLOCK_SIZE_N": 64, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 4, "num_stages": 4}}
+{"type": "accuracy", "shape": "qkv_proj", "m": 4096, "method": "candidate_128x128", "finite": true, "mismatched_vs_tuned": 0, "max_abs_error_fp32": 0.007804393768310547, "normalized_rmse_fp32": 0.001653843093663454}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 0, "us": 202.9900074005127, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 1, "us": 226.53141021728516, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 2, "us": 231.1168909072876, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 3, "us": 224.9769926071167, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 4, "us": 220.85158824920654, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 5, "us": 217.83430576324463, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x128", "trial": 6, "us": 217.49670505523682, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 3}}
+{"type": "accuracy", "shape": "qkv_proj", "m": 4096, "method": "torch_strict", "finite": true, "mismatched_vs_tuned": null, "max_abs_error_fp32": 0.007804393768310547, "normalized_rmse_fp32": 0.001653843093663454}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 0, "us": 172.26020097732544, "config": null}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 1, "us": 184.30629968643188, "config": null}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 2, "us": 185.01880168914795, "config": null}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 3, "us": 183.0338954925537, "config": null}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 4, "us": 172.60550260543823, "config": null}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 5, "us": 174.84279870986938, "config": null}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "torch_strict", "trial": 6, "us": 182.4834942817688, "config": null}
+{"type": "accuracy", "shape": "qkv_proj", "m": 4096, "method": "persistent_default", "finite": true, "mismatched_vs_tuned": null, "max_abs_error_fp32": 0.007804393768310547, "normalized_rmse_fp32": 0.001653843093663454}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 0, "us": 200.65770149230957, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 1, "us": 207.40389823913574, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 2, "us": 212.86439895629883, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 3, "us": 215.48519134521484, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 4, "us": 215.0681972503662, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 5, "us": 215.06459712982178, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "persistent_default", "trial": 6, "us": 215.14921188354492, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 128, "BLOCK_SIZE_K": 64, "GROUP_SIZE_M": 8, "num_stages": 3, "num_warps": 8}}
+{"type": "accuracy", "shape": "qkv_proj", "m": 4096, "method": "candidate_128x256", "finite": true, "mismatched_vs_tuned": 0, "max_abs_error_fp32": 0.007804393768310547, "normalized_rmse_fp32": 0.001653843093663454}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 0, "us": 236.71460151672363, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 1, "us": 222.03691005706787, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 2, "us": 227.3658037185669, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 3, "us": 225.64449310302734, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 4, "us": 223.16529750823975, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 5, "us": 223.0889081954956, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "timing", "shape": "qkv_proj", "m": 4096, "n": 4096, "k": 2048, "method": "candidate_128x256", "trial": 6, "us": 223.25439453125, "config": {"BLOCK_SIZE_M": 128, "BLOCK_SIZE_N": 256, "BLOCK_SIZE_K": 128, "GROUP_SIZE_M": 8, "num_warps": 8, "num_stages": 2}}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 1, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 4, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 4, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 4, "position": 3, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 5, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 5, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 5, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 8, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 8, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 8, "position": 7, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 9, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 9, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 9, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 16, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 16, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 16, "position": 15, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 17, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 17, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 17, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 32, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 32, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 32, "position": 31, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 33, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 33, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 33, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 64, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 64, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 64, "position": 63, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 65, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 65, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 65, "position": 64, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 256, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 256, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 256, "position": 255, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 257, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 257, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 257, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 512, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 512, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 512, "position": 511, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 513, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 513, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 513, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 1024, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 1024, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 1024, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 1025, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 1025, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 1025, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 2047, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 2047, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 2047, "position": 2046, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 2048, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 2048, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 2048, "position": 2047, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 2049, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 2049, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 2049, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 4096, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 4096, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "torch_strict", "m": 4096, "position": 4095, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 1, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 4, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 4, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 4, "position": 3, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 5, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 5, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 5, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 8, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 8, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 8, "position": 7, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 9, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 9, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 9, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 16, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 16, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 16, "position": 15, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 17, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 17, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 17, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 32, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 32, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 32, "position": 31, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 33, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 33, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 33, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 64, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 64, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 64, "position": 63, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 65, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 65, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 65, "position": 64, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 256, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 256, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 256, "position": 255, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 257, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 257, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 257, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 512, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 512, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 512, "position": 511, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 513, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 513, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 513, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 1024, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 1024, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 1024, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 1025, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 1025, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 1025, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 2047, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 2047, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 2047, "position": 2046, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 2048, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 2048, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 2048, "position": 2047, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 2049, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 2049, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 2049, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 4096, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 4096, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_default", "m": 4096, "position": 4095, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 1, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 4, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 4, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 4, "position": 3, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 5, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 5, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 5, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 8, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 8, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 8, "position": 7, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 9, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 9, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 9, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 16, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 16, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 16, "position": 15, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 17, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 17, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 17, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 32, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 32, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 32, "position": 31, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 33, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 33, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 33, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 64, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 64, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 64, "position": 63, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 65, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 65, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 65, "position": 64, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 256, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 256, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 256, "position": 255, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 257, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 257, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 257, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 512, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 512, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 512, "position": 511, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 513, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 513, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 513, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 1024, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 1024, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 1024, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 1025, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 1025, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 1025, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 2047, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 2047, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 2047, "position": 2046, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 2048, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 2048, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 2048, "position": 2047, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 2049, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 2049, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 2049, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 4096, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 4096, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "persistent_tuned", "m": 4096, "position": 4095, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 1, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 4, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 4, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 4, "position": 3, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 5, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 5, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 5, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 8, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 8, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 8, "position": 7, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 9, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 9, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 9, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 16, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 16, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 16, "position": 15, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 17, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 17, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 17, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 32, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 32, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 32, "position": 31, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 33, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 33, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 33, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 64, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 64, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 64, "position": 63, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 65, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 65, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 65, "position": 64, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 256, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 256, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 256, "position": 255, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 257, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 257, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 257, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 512, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 512, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 512, "position": 511, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 513, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 513, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 513, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 1024, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 1024, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 1024, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 1025, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 1025, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 1025, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 2047, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 2047, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 2047, "position": 2046, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 2048, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 2048, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 2048, "position": 2047, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 2049, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 2049, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 2049, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 4096, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 4096, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x128", "m": 4096, "position": 4095, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 1, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 4, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 4, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 4, "position": 3, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 5, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 5, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 5, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 8, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 8, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 8, "position": 7, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 9, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 9, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 9, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 16, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 16, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 16, "position": 15, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 17, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 17, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 17, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 32, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 32, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 32, "position": 31, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 33, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 33, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 33, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 64, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 64, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 64, "position": 63, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 65, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 65, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 65, "position": 64, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 256, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 256, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 256, "position": 255, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 257, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 257, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 257, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 512, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 512, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 512, "position": 511, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 513, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 513, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 513, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 1024, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 1024, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 1024, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 1025, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 1025, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 1025, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 2047, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 2047, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 2047, "position": 2046, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 2048, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 2048, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 2048, "position": 2047, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 2049, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 2049, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 2049, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 4096, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 4096, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 17, "method": "candidate_128x256", "m": 4096, "position": 4095, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 1, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 4, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 4, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 4, "position": 3, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 5, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 5, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 5, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 8, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 8, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 8, "position": 7, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 9, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 9, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 9, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 16, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 16, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 16, "position": 15, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 17, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 17, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 17, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 32, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 32, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 32, "position": 31, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 33, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 33, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 33, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 64, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 64, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 64, "position": 63, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 65, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 65, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 65, "position": 64, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 256, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 256, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 256, "position": 255, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 257, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 257, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 257, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 512, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 512, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 512, "position": 511, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 513, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 513, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 513, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 1024, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 1024, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 1024, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 1025, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 1025, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 1025, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 2047, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 2047, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 2047, "position": 2046, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 2048, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 2048, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 2048, "position": 2047, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 2049, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 2049, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 2049, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 4096, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 4096, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "torch_strict", "m": 4096, "position": 4095, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 1, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 4, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 4, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 4, "position": 3, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 5, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 5, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 5, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 8, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 8, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 8, "position": 7, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 9, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 9, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 9, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 16, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 16, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 16, "position": 15, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 17, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 17, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 17, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 32, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 32, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 32, "position": 31, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 33, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 33, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 33, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 64, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 64, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 64, "position": 63, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 65, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 65, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 65, "position": 64, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 256, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 256, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 256, "position": 255, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 257, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 257, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 257, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 512, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 512, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 512, "position": 511, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 513, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 513, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 513, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 1024, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 1024, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 1024, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 1025, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 1025, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 1025, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 2047, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 2047, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 2047, "position": 2046, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 2048, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 2048, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 2048, "position": 2047, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 2049, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 2049, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 2049, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 4096, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 4096, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_default", "m": 4096, "position": 4095, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 1, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 4, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 4, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 4, "position": 3, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 5, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 5, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 5, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 8, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 8, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 8, "position": 7, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 9, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 9, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 9, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 16, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 16, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 16, "position": 15, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 17, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 17, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 17, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 32, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 32, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 32, "position": 31, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 33, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 33, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 33, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 64, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 64, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 64, "position": 63, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 65, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 65, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 65, "position": 64, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 256, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 256, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 256, "position": 255, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 257, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 257, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 257, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 512, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 512, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 512, "position": 511, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 513, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 513, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 513, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 1024, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 1024, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 1024, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 1025, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 1025, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 1025, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 2047, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 2047, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 2047, "position": 2046, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 2048, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 2048, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 2048, "position": 2047, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 2049, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 2049, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 2049, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 4096, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 4096, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "persistent_tuned", "m": 4096, "position": 4095, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 1, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 4, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 4, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 4, "position": 3, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 5, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 5, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 5, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 8, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 8, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 8, "position": 7, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 9, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 9, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 9, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 16, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 16, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 16, "position": 15, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 17, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 17, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 17, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 32, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 32, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 32, "position": 31, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 33, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 33, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 33, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 64, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 64, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 64, "position": 63, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 65, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 65, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 65, "position": 64, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 256, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 256, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 256, "position": 255, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 257, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 257, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 257, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 512, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 512, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 512, "position": 511, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 513, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 513, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 513, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 1024, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 1024, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 1024, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 1025, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 1025, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 1025, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 2047, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 2047, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 2047, "position": 2046, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 2048, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 2048, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 2048, "position": 2047, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 2049, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 2049, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 2049, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 4096, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 4096, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x128", "m": 4096, "position": 4095, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 1, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 4, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 4, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 4, "position": 3, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 5, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 5, "position": 2, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 5, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 8, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 8, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 8, "position": 7, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 9, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 9, "position": 4, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 9, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 16, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 16, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 16, "position": 15, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 17, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 17, "position": 8, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 17, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 32, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 32, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 32, "position": 31, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 33, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 33, "position": 16, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 33, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 64, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 64, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 64, "position": 63, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 65, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 65, "position": 32, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 65, "position": 64, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 256, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 256, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 256, "position": 255, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 257, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 257, "position": 128, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 257, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 512, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 512, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 512, "position": 511, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 513, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 513, "position": 256, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 513, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 1024, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 1024, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 1024, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 1025, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 1025, "position": 512, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 1025, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 2047, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 2047, "position": 1023, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 2047, "position": 2046, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 2048, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 2048, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 2048, "position": 2047, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 2049, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 2049, "position": 1024, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 2049, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 4096, "position": 0, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 4096, "position": 2048, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "invariance", "shape": "qkv_proj", "seed": 43, "method": "candidate_128x256", "m": 4096, "position": 4095, "mismatched_elements": 0, "max_abs_difference": 0.0}
+{"type": "complete", "tuned_invariance_failures": 0}

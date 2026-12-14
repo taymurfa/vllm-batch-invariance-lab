@@ -1,0 +1,110 @@
+[
+  {
+    "round": 0,
+    "variant": "control",
+    "samples": 130,
+    "during_measured_calls": {
+      "temperature.gpu": {
+        "min": 41.0,
+        "median": 61.0,
+        "max": 69.0
+      },
+      "power.draw [W]": {
+        "min": 221.27,
+        "median": 297.615,
+        "max": 311.45
+      },
+      "clocks.current.sm [MHz]": {
+        "min": 900.0,
+        "median": 1717.5,
+        "max": 1785.0
+      },
+      "utilization.gpu [%]": {
+        "min": 24.0,
+        "median": 100.0,
+        "max": 100.0
+      }
+    }
+  },
+  {
+    "round": 1,
+    "variant": "candidate",
+    "samples": 133,
+    "during_measured_calls": {
+      "temperature.gpu": {
+        "min": 58.0,
+        "median": 66.0,
+        "max": 70.0
+      },
+      "power.draw [W]": {
+        "min": 240.96,
+        "median": 304.11,
+        "max": 311.9
+      },
+      "clocks.current.sm [MHz]": {
+        "min": 855.0,
+        "median": 1680.0,
+        "max": 1785.0
+      },
+      "utilization.gpu [%]": {
+        "min": 31.0,
+        "median": 100.0,
+        "max": 100.0
+      }
+    }
+  },
+  {
+    "round": 2,
+    "variant": "candidate",
+    "samples": 128,
+    "during_measured_calls": {
+      "temperature.gpu": {
+        "min": 58.0,
+        "median": 66.0,
+        "max": 69.0
+      },
+      "power.draw [W]": {
+        "min": 244.35,
+        "median": 304.855,
+        "max": 311.19
+      },
+      "clocks.current.sm [MHz]": {
+        "min": 825.0,
+        "median": 1672.5,
+        "max": 1785.0
+      },
+      "utilization.gpu [%]": {
+        "min": 52.0,
+        "median": 100.0,
+        "max": 100.0
+      }
+    }
+  },
+  {
+    "round": 3,
+    "variant": "control",
+    "samples": 132,
+    "during_measured_calls": {
+      "temperature.gpu": {
+        "min": 58.0,
+        "median": 65.0,
+        "max": 68.0
+      },
+      "power.draw [W]": {
+        "min": 219.3,
+        "median": 304.885,
+        "max": 310.96
+      },
+      "clocks.current.sm [MHz]": {
+        "min": 900.0,
+        "median": 1620.0,
+        "max": 1785.0
+      },
+      "utilization.gpu [%]": {
+        "min": 30.0,
+        "median": 100.0,
+        "max": 100.0
+      }
+    }
+  }
+]
