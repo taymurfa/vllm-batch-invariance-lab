@@ -1,0 +1,15 @@
+diff --git a/vllm/model_executor/determinism/batch_invariant_configs.py b/vllm/model_executor/determinism/batch_invariant_configs.py
+--- a/vllm/model_executor/determinism/batch_invariant_configs.py
++++ b/vllm/model_executor/determinism/batch_invariant_configs.py
+@@ -147,7 +147,10 @@
+                 (256, _MatmulMConfig(64, 256, 4, 2)),
+                 (512, _MatmulMConfig(64, 64, 4, 3)),
+                 (1024, _MatmulMConfig(64, 128, 4, 3)),
+-                (2048, _MatmulMConfig(64, 64, 4, 4)),
++                (2047, _MatmulMConfig(64, 64, 4, 4)),
++                (4096, _MatmulMConfig(128, 128, 8, 3)),
++                # Larger M values reuse the final bucket.
++                (4097, _MatmulMConfig(64, 64, 4, 4)),
+             ),
+         ),
+         (151936, 2048): _MatmulShapeConfig(

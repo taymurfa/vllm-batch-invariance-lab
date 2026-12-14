@@ -1,4 +1,4 @@
-"""Plot the independent repeat; keep NVL and PCIe measurements separate."""
+"""Plot one model comparison using the device recorded in its metadata."""
 
 import argparse
 import json
@@ -11,6 +11,7 @@ import numpy as np
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('directory', type=Path)
+parser.add_argument('--gpu-label', help='Display name for the measured GPU variant')
 args = parser.parse_args()
 report = json.loads((args.directory / 'validation.json').read_text())
 rows = report['rows']
@@ -30,10 +31,11 @@ for ax, outputs in zip(axes, [1, 128]):
         ax.text(j, i, label, ha='center', va='center', fontsize=13,
                 color='white' if abs(value) > limit * .6 else '#17202a')
 fig.suptitle('QKV candidate: independent workload regression check', fontsize=15, fontweight='bold', y=.98)
-fig.text(.5, .885, 'H100 NVL · Qwen3-1.7B BF16 · invariant mode enabled in both variants', ha='center', fontsize=10)
+gpu = args.gpu_label or report['environment']['gpu']
+fig.text(.5, .885, f'{gpu} · Qwen3-1.7B BF16 · invariant mode enabled in both variants', ha='center', fontsize=10)
 fig.subplots_adjust(top=.79, bottom=.25, left=.09, right=.83, wspace=.47)
 color_axis = fig.add_axes([.87, .28, .025, .48])
 fig.colorbar(plot, cax=color_axis, label='Median latency change (%)')
-fig.text(.5, .075, 'Negative = faster; positive = slower. Medians of two process medians per variant.\n30 batches per workload per process; no confidence intervals. See raw means, p95, maxima, and diagnostics.',
+fig.text(.5, .075, 'Negative values indicate lower latency. Medians of two process medians per variant.\n30 batches per workload per process. See the data for means, p95, maxima, and diagnostics.',
          ha='center', fontsize=8.5, color='#475569')
 fig.savefig(args.directory / 'regression-map.png', dpi=180, facecolor='white')

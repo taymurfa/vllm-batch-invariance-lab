@@ -1,0 +1,53 @@
+diff --git a/vllm/model_executor/determinism/batch_invariant.py b/vllm/model_executor/determinism/batch_invariant.py
+index edc903e..5f963ef 100644
+--- a/vllm/model_executor/determinism/batch_invariant.py
++++ b/vllm/model_executor/determinism/batch_invariant.py
+@@ -357,7 +357,7 @@ def matmul_persistent(
+         B_LARGE=b.numel() > 2**31,
+         C_LARGE=c.numel() > 2**31,
+         HAS_BIAS=bias is not None,
+-        **_get_matmul_config(M, N, K, dtype, configs[dtype]),
++        **_get_matmul_config(M, N, K, dtype, configs[dtype], out_dtype=c.dtype),
+     )
+     return c
+ 
+diff --git a/vllm/model_executor/determinism/batch_invariant_configs.py b/vllm/model_executor/determinism/batch_invariant_configs.py
+index 74b14e4..6afd5ee 100644
+--- a/vllm/model_executor/determinism/batch_invariant_configs.py
++++ b/vllm/model_executor/determinism/batch_invariant_configs.py
+@@ -147,7 +147,10 @@ _BATCH_INVARIANT_MATMUL_TUNED_CONFIGS: dict[
+                 (256, _MatmulMConfig(64, 256, 4, 2)),
+                 (512, _MatmulMConfig(64, 64, 4, 3)),
+                 (1024, _MatmulMConfig(64, 128, 4, 3)),
+-                (2048, _MatmulMConfig(64, 64, 4, 4)),
++                (2047, _MatmulMConfig(64, 64, 4, 4)),
++                (4096, _MatmulMConfig(128, 128, 8, 3)),
++                # Larger M values reuse the final bucket.
++                (4097, _MatmulMConfig(64, 64, 4, 4)),
+             ),
+         ),
+         (151936, 2048): _MatmulShapeConfig(
+@@ -1560,6 +1563,8 @@ def _get_matmul_config(
+     K: int,
+     dtype: torch.dtype,
+     default: dict[str, int],
++    *,
++    out_dtype: torch.dtype | None = None,
+ ) -> dict[str, int]:
+     if not _TUNED_MATMUL_CONFIGS_RESOLVED:
+         resolve_tuned_matmul_configs()
+@@ -1574,6 +1579,14 @@ def _get_matmul_config(
+             shape_config = _HOPPER_GENERIC_MATMUL_CONFIG
+         else:
+             return default
++    # The larger QKV tile exceeds shared memory when writing FP32.
++    if (
++        _TUNED_MATMUL_ARCH_FAMILY == "hopper"
++        and (N, K) == (4096, 2048)
++        and out_dtype == torch.float32
++        and 2048 <= M <= 4096
++    ):
++        M = 2047
+     # Values above the tuned range reuse the largest bucket;
+     # shape-wide BLOCK_K keeps this batch-invariant.
+     m_config = shape_config.m_buckets[-1][1]

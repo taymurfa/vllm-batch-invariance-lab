@@ -7,6 +7,16 @@ map, kernel profiles, JIT-spike diagnosis, and an experimental QKV tile change.
 Experiments and code were developed with AI assistance. The results below are
 measured pilot findings, with limitations retained alongside the data.
 
+## Guarded source patch on H100 SXM
+
+The patch keeps the original tile for FP32 output and chooses the faster tile
+for BF16 output at the targeted QKV shape. It passed 78 bitwise kernel checks
+with zero launch failures. On Qwen3-1.7B, median batch latency for 2,048 input
+tokens and one output token fell **4.7–5.8%** across batch sizes 1, 8, and 16.
+The four model processes completed **1,440 timed batches** and **72 exact
+checks**, with zero monitored JIT events during timing. The largest median
+increase across all 12 workloads was 2.4%. [Patch and measurements](docs/HOPPER-OUTPUT-DTYPE.md)
+
 ## Findings
 
 - On H100 PCIe, the initial invariant-on/off grid showed **13.5–89.4% higher
@@ -104,8 +114,12 @@ runs, source snapshots, and reproduction commands.
 
 ## Next work
 
-More independent processes with steadier GPU clocks, broader numerical/model
-coverage, and the full row-count range of a production table entry need validation
-before proposing an upstream change. Existing architecture tuning and runtime-M
+The H100 SXM table-only experiments found an FP32 shared-memory failure in the
+three-stage candidate and a latency regression in the two-stage candidate.
+[Hopper table-only results](docs/HOPPER-PATCH.md)
+
+Further validation includes more independent processes, additional Hopper
+devices and model shapes, and compatibility with upstream specialization
+warmup. Existing architecture tuning and runtime-M
 work are acknowledged in [the methods](docs/METHODS.md); this project does not
 claim those mechanisms as new inventions.

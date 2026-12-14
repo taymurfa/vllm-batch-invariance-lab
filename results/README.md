@@ -7,6 +7,8 @@ The original local artifacts are retained separately.
 
 | Path | Status | Contents |
 |---|---|---|
+| `hopper-guarded-stage5/` | H100 SXM guarded source patch | BF16 and FP32 kernel checks, paired kernel timings, four model workers, timing summaries, and exact benchmark sources |
+| `hopper-patch-stage4/` | Rejected table-only variants | Three-stage FP32 launch failures and the two-stage latency regression |
 | `qkv-repeat-stage3-v3/` | Accepted independent NVL repeat | Four workers, 1,440 timed batches, numerical/JIT/configuration validation, telemetry, source snapshots |
 | `qkv-boundaries-stage3/` | Accepted sampled kernel checks | Six boundary sizes, 134 row checks per method, full-array comparisons, exact probe source |
 | `qkv-model-stage2/` | Exploratory PCIe candidate pilot | Two selected workloads, four workers, 80 timed batches; retains the latency outlier |
@@ -26,6 +28,7 @@ hash matches its raw metadata.
 
 ```bash
 .venv/bin/python analyze_repeat.py results/qkv-repeat-stage3-v3
+.venv/bin/python analyze_repeat.py results/hopper-guarded-stage5/model
 .venv/bin/python analyze_matmul.py results/qkv-boundaries-stage3
 .venv/bin/python analyze_qkv.py results/qkv-model-stage2
 .venv/bin/python analyze.py results/full-v2-2026-12-13
@@ -35,6 +38,7 @@ Rendering requires the optional plotting dependencies:
 
 ```bash
 .venv/bin/python render_repeat.py results/qkv-repeat-stage3-v3
+.venv/bin/python render_repeat.py results/hopper-guarded-stage5/model --gpu-label 'H100 SXM'
 .venv/bin/python render_results.py results/full-v2-2026-12-13
 .venv/bin/python render_matmul.py
 ```

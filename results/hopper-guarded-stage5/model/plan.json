@@ -1,0 +1,76 @@
+{
+  "variants": [
+    "control",
+    "candidate",
+    "candidate",
+    "control"
+  ],
+  "cells": [
+    [
+      1,
+      128,
+      1
+    ],
+    [
+      1,
+      128,
+      128
+    ],
+    [
+      1,
+      2048,
+      1
+    ],
+    [
+      1,
+      2048,
+      128
+    ],
+    [
+      8,
+      128,
+      1
+    ],
+    [
+      8,
+      128,
+      128
+    ],
+    [
+      8,
+      2048,
+      1
+    ],
+    [
+      8,
+      2048,
+      128
+    ],
+    [
+      16,
+      128,
+      1
+    ],
+    [
+      16,
+      128,
+      128
+    ],
+    [
+      16,
+      2048,
+      1
+    ],
+    [
+      16,
+      2048,
+      128
+    ]
+  ],
+  "trials": 30,
+  "warmups": 5,
+  "driver_sha256": "6f79dd5c8d118fb31f2ae1031fac1b88279a9857e2c395d5134588d3ccc1a114",
+  "experiment_sha256": "6c85f1a474eeaefacfc0bd252d8342772648c7d68c8e955cefe2489a63b42d71",
+  "candidate_sha256": "739958f75b8e71315ca92872ae4623d0b6de21515c6190585f19e52e83d0c099",
+  "diagnostics_sha256": "70d32b2e2db79000d00dcab33cf539d27519dfa6c0d21ecd11204ee405fdfbfc"
+}
